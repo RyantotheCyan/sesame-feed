@@ -7,7 +7,7 @@
       "date": "2026-06-18",
       "title": "The Morning Market",
       "topic": "Food",
-      "editorNote": "A short market scene today — listen for the little negotiations that make the verbs useful.",
+      "editorNote": "A short market scene — listen for the little negotiations that make the verbs useful.",
       "editorSignature": "Mina",
       "passage": "At dawn the square fills with the smell of fresh produce. Every vendor arranges a stall piled high with fruit, and the earliest shoppers arrive to haggle before the best crates are gone. A good bargain, they say, is half the fun; the rest is the talk.",
       "targetWords": [
@@ -19,6 +19,13 @@
       "targetPhrases": [
         "fresh produce"
       ],
+      "targetGlosses": {
+        "fresh produce": "nông sản tươi",
+        "vendor": "người bán hàng",
+        "stall": "sạp, quầy hàng",
+        "haggle": "mặc cả",
+        "bargain": "món hời"
+      },
       "comprehension": {
         "prompt": "Why do the earliest shoppers arrive before dawn?",
         "options": [
@@ -35,7 +42,7 @@
       "date": "2026-07-15",
       "title": "The Long Way Home",
       "topic": "Daily Life",
-      "editorNote": "An evening detour today — the small verbs of a walk that nobody is timing.",
+      "editorNote": "An evening detour — the small verbs of a walk that nobody is timing.",
       "editorSignature": "Mina",
       "passage": "The bus sighs at the curb and she lets it go. There is an errand she has been meaning to finish all week, but the light is low and gold, so she decides to linger instead and take the long way home, past the repair shop with its shutters already down. A neighbor is out sweeping his step; they nod at each other and neither stops to talk. Further on, two men argue cheerfully about a football match nobody won. Nothing is settled by the time she reaches her door, and nothing needed to be.",
       "targetWords": [
@@ -48,6 +55,14 @@
       "targetPhrases": [
         "long way home"
       ],
+      "targetGlosses": {
+        "errand": "việc vặt",
+        "linger": "nán lại, la cà",
+        "long way home": "đường vòng về nhà",
+        "nod": "gật đầu chào",
+        "argue": "tranh cãi",
+        "settled": "được giải quyết, ngã ngũ"
+      },
       "comprehension": {
         "prompt": "Why does she let the bus go?",
         "options": [
@@ -64,7 +79,7 @@
       "date": "2026-07-16",
       "title": "The Bakers Who Work While the City Sleeps",
       "topic": "Work",
-      "editorNote": "Today's edition keeps the hours of the people who make your morning — read it for the verbs of patience.",
+      "editorNote": "This edition keeps the hours of the people who make your morning — read it for the verbs of patience.",
       "editorSignature": "Mina",
       "passage": "By half past three the ovens are already warm, and the street outside has the particular quiet that lasts only a few hours. Hùng has worked this shift for eleven years. He says he no longer notices the hour; his body simply wakes. The work is repetitive, though he insists it is never dull. Flour, water, salt, time. He lets the dough rest, then folds it, then lets it rest again. Bread cannot be hurried. It can only be attended to, the way you attend to something that is quietly alive. The younger bakers arrive at four and are, for the first month or so, always a little too fast. They want to knead harder, prove quicker, push the oven hotter. Hùng lets them. The bread teaches them what he cannot. Around five the first batch comes out, and the smell reaches the street before the light does. A taxi driver pulls over without being called; he has stopped here for years and has never once been asked what he wants. By six the shelves are full, the shop is loud, and not one customer will think about the eleven hours standing behind the loaf in their hand. Hùng likes it that way. A good loaf, he says, should look effortless — and that is the whole trick of the trade. The labor disappears into the thing it makes.",
       "targetWords": [
@@ -79,6 +94,16 @@
       "targetPhrases": [
         "attended to"
       ],
+      "targetGlosses": {
+        "shift": "ca làm việc",
+        "repetitive": "lặp đi lặp lại",
+        "dull": "buồn tẻ, nhàm chán",
+        "dough": "bột nhào",
+        "attended to": "chăm chút, chăm sóc",
+        "knead": "nhào (bột)",
+        "batch": "mẻ (bánh)",
+        "effortless": "nhẹ nhàng, như không tốn sức"
+      },
       "comprehension": {
         "prompt": "What does Hùng mean when he says a good loaf should look effortless?",
         "options": [
